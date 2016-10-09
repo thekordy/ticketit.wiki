@@ -1,6 +1,6 @@
 ##Configuring the master view
 
-Ticketit views system is developed to integrate with the current project master view (Ticketit uses [Bootstrap framwork](http://getbootstrap.com)).
+Ticketit views system is developed to integrate with the current project master view (Ticketit uses [Bootstrap framework](http://getbootstrap.com)).
 The master view file is the main view file that is using "yield" to call header, content, footer sections. It should be located at resources/views (ex. resources/views/master.blade.php), open it and make sure it yields for page, content, and footer.
 
 @yield('page')  Page section for passing the current page title
