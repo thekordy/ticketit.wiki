@@ -24,3 +24,6 @@ class SomeController extends Controller
 Route::resource($main_route_path, 'App\Http\Controllers\SomeController', [
 ...
 ```
+4. Go to the ticketit administration panel/menu `settings -> configuration -> Initial -> routes` and set routes to the full path of the `app/Http/ticketit_routes.php` file 
+
+![ticketit routes setting](https://cloud.githubusercontent.com/assets/11343048/19702808/e4597830-9b09-11e6-9290-5ca95d6f8d1f.png)
