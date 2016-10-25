@@ -11,6 +11,7 @@
 4. [Ticketit configurations parameters](https://github.com/thekordy/ticketit/wiki/Ticketit-settings-parameters)
 5. [Generating demo content](https://github.com/thekordy/ticketit/wiki/generate-demo-content)
 6. [Changes in the code 0.2.2+](https://github.com/thekordy/ticketit/wiki/v0.2.2-changes)
+7. [Custom routes and customizing Ticketit functions](https://github.com/thekordy/ticketit/wiki/Custom-routes-and-customizing-Ticketit-functions)
 
 ## v0.1.0 Wiki:
 
