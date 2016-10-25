@@ -4,3 +4,4 @@
 * [Integrating Ticketit with your site template](https://github.com/thekordy/ticketit/wiki/Integrating-Ticketit-views-with-your-project-template)
 * [Ticketit Admin panel](https://github.com/thekordy/ticketit/wiki/Admin-panel)
 * [Ticketit configurations parameters](https://github.com/thekordy/ticketit/wiki/Ticketit-settings-parameters)
+* [Custom routes and customizing Ticketit functions](https://github.com/thekordy/ticketit/wiki/Custom-routes-and-customizing-Ticketit-functions)
