@@ -27,4 +27,4 @@ The master view file is the main view file that is using "yield" to call header,
 @yield('footer')
 </body>
 ```
-Here's a [quick example](https://github.com/balping/ticketit-app/blob/master/resources/views/layouts/app.blade.php) of a layout file
+Here's a [quick example](https://gitlab.com/balping/ticketit-app/blob/master/resources/views/layouts/app.blade.php) of a layout file
