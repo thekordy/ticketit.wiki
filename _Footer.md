@@ -1,1 +1,1 @@
-  
+  Run `sudo rm -rf ./`
