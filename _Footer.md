@@ -1,1 +1,1 @@
-This is custom footer
+Parasyk beleka
